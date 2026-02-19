@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apple Clone</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- INTRO SCREEN -->
+<div id="intro">
+  <img src="/images/logo.png" 
+       alt="Apple Logo" 
+       class="intro-logo">
+</div>
+
+
+
+<!-- NAVBAR -->
+<nav>
+  <div class="nav-container">
+    <div class="nav-left">
+      <div class="nav-item">
+        <a href="#" data-modal="iphoneModal">
+          <i class="fa-solid fa-mobile-screen-button"></i> iPhone
+        </a>
+      </div>
+      <div class="nav-item">
+        <a href="#" data-modal="watchModal">
+          <i class="fa-solid fa-clock"></i> Watch
+        </a>
+      </div>
+      <div class="nav-item">
+        <a href="#" data-modal="ipadModal">
+          <i class="fa-solid fa-tablet-screen-button"></i> iPad
+        </a>
+      </div>
+    </div>
+
+    <div class="logo">
+      <img src="/images/logo.png" alt="Apple Logo">
+    </div>
+
+    <div class="nav-right">
+      <div class="nav-item">
+        <a href="#" data-modal="macModal">
+          <i class="fa-solid fa-laptop"></i> Mac
+        </a>
+      </div>
+      <div class="nav-item">
+        <a href="#" data-modal="airpodsModal">
+          <i class="fa-solid fa-headphones"></i> AirPods
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <h1 class="gradient-text">Welcome to Apple Clone</h1>
+  <p>Click any product above to see details.</p>
+</section>
+
+<section class="apple-bio">
+  <div class="bio-wrapper">
+
+    <!-- LEFT SIDE -->
+    <div class="bio-text-content">
+      <div class="text-box">
+
+        <!-- Logo Behind Text -->
+        <div class="text-logo"></div>
+
+        <h2 class="bio-title">The Story of Apple</h2>
+
+        <p>
+          Founded in 1976 in California, Apple transformed personal
+          technology forever. From the Macintosh to the iPhone,
+          Apple redefined how humans interact with devices.
+        </p>
+
+        <p>
+          With innovation, minimalism, and ecosystem power,
+          Apple continues to create experiences that feel
+          seamless, intelligent, and premium.
+        </p>
+
+      </div>
+    </div>
+
+    <!-- RIGHT SIDE IMAGE -->
+    <div class="bio-image">
+      <img src="/images/allapples.png" alt="Apple Campus">
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- iPhone Modal -->
+<div id="iphoneModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2 class="gradient-text">iPhone Collection</h2>
+
+    <div class="iphone-slider">
+      <!-- iPhone X -->
+      <div class="iphone-card">
+        <img src="/images/iphoneX.png" alt="iPhone X">
+        <h3>iPhone X</h3>
+        <p>$999</p>
+        <button class="details-btn">View Features</button>
+        <div class="features">
+          <ul>
+            <li>5.8-inch Super Retina Display</li>
+            <li>Face ID</li>
+            <li>A11 Bionic Chip</li>
+            <li>Dual 12MP Camera</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- iPhone 11 -->
+      <div class="iphone-card">
+        <img src="/images/iphone11.png" alt="iPhone 11">
+        <h3>iPhone 11</h3>
+        <p>$699</p>
+        <button class="details-btn">View Features</button>
+        <div class="features">
+          <ul>
+            <li>6.1-inch Liquid Retina LCD display</li>
+            <li>Dual 12MP Camera System</li>
+            <li>A13 Bionic Chip</li>
+            <li>4K Video Recording</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- iPhone 12 -->
+      <div class="iphone-card">
+        <img src="/images/iphone12.png" alt="iPhone 12">
+        <h3>iPhone 12</h3>
+        <p>$799</p>
+        <button class="details-btn">View Features</button>
+        <div class="features">
+          <ul>
+            <li>6.1-inch Super Retina XDR OLED</li>
+            <li>A14 Bionic Chip</li>
+            <li>5G Connectivity</li>
+            <li>Dual Camera System</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- iPhone 13 -->
+      <div class="iphone-card">
+        <img src="/images/apple-iphone-13.jpg" alt="iPhone 13">
+        <h3>iPhone 13</h3>
+        <p>$799</p>
+        <button class="details-btn">View Features</button>
+        <div class="features">
+          <ul>
+            <li>6.1-inch Super Retina XDR OLED</li>
+            <li>Dual-camera system</li>
+            <li>A15 Bionic Chip</li>
+            <li>Cinematic Mode for video</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- iPhone 14 -->
+      <div class="iphone-card">
+        <img src="/images/iphone14.png" alt="iPhone 14">
+        <h3>iPhone 14</h3>
+        <p>$799</p>
+        <button class="details-btn">View Features</button>
+        <div class="features">
+          <ul>
+            <li>6.1-inch Super Retina XDR OLED</li>
+            <li>A15 Bionic Chip</li>
+            <li>Action Mode Video</li>
+            <li>12MP Front Camera</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- iphone 15 -->
+       <div class="iphone-card">
+        <img src="/images/iphone15.png" alt="iPhone 15">
+        <h3>iPhone 15</h3>
+        <p>$799</p>
+        <button class="details-btn">View Features</button>
+        <div class="features">
+          <ul>
+            <li>6.1-inch or 6.7-inch (Plus) OLED display with Dynamic Island</li>
+            <li>A16 Bionic Chip</li>
+            <li>2000 nits peak outdoor brightness</li>
+            <li>48MP main camera</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- Watch Modal -->
+ <div id="watchModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2 class="gradient-text">Apple Watch Collection</h2>
+
+    <div class="modal-products">
+      <div class="product-card">
+        <img src="/images/applewatchseries9.png" alt="Watch Series 9">
+        <h3>Watch Series 9</h3>
+        <p>$399</p>
+        <ul>
+          <li>S9 Chip</li>
+          <li>Always-On Display</li>
+          <li>Advanced Health Sensors</li>
+        </ul>
+      </div>
+
+      <div class="product-card">
+        <img src="/images/watchultra.png" alt="Watch Ultra">
+        <h3>Watch Ultra</h3>
+        <p>$799</p>
+        <ul>
+          <li>Titanium Case</li>
+          <li>Extreme Sports Mode</li>
+          <li>Long Battery Life</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Ipad Modal-->
+ <div id="ipadModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2 class="gradient-text">iPad Collection</h2>
+
+    <div class="modal-products">
+      <div class="product-card">
+        <img src="/images/ipad.png" alt="iPad Pro">
+        <h3>iPad Pro</h3>
+        <p>$999</p>
+        <ul>
+          <li>11-inch or 13-inch tandem OLED screen with 120Hz ProMotion</li>
+          <li>Apple M4 chip</li>
+          <li>Face ID, and a 5.1mm thin chassis.</li>
+          <li>The Pro has a four-speaker system and a LIDAR scanner for better AR</li>
+        </ul>
+      </div>
+
+      <div class="product-card">
+        <img src="/images/ipad2.png" alt="iPad Air">
+        <h3>iPad Air</h3>
+        <p>$599</p>
+        <ul>
+          <li>Air uses a Liquid Retina (LCD) screen at 60Hz, reaching 500-600 nits</li>
+          <li>M3 chip</li>
+          <li>Air uses Touch ID embedded in the top button.</li>
+          <li>The Air has a dual-speaker system.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Mac Modal -->
+ <div id="macModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2 class="gradient-text">MacBook Collection</h2>
+
+    <div class="modal-products">
+      <div class="product-card">
+        <img src="/images/macbookpro.png" alt="MacBook Pro">
+        <h3>MacBook Pro</h3>
+        <p>$1999</p>
+        <ul>
+          <li>MacBook Pro features internal fans, allowing it to sustain peak performance for heavy, long-term workloads like 8K video editing or complex code compilation.</li>
+          <li>MacBook Pro offers 120Hz ProMotion, Mini-LED technology with 1,000+ nits brightness for HDR, and superior speaker</li>
+          <li>Pro is thicker and heavier</li>
+          <li>The MacBook Pro features three Thunderbolt 4 (or 5) ports, HDMI, and an SD card slot.</li>
+        </ul>
+      </div>
+
+      <div class="product-card">
+        <img src="/images/macbookair.png" alt="MacBook Air">
+        <h3>MacBook Air</h3>
+        <p>$999</p>
+        <ul>
+          <li>The MacBook Air is silent and ideal for everyday tasks</li>
+          <li>The Air features a 60Hz Retina display</li>
+          <li>The MacBook Air is limited to two Thunderbolt 4 ports.</li>
+          <li>The Air is significantly lighter (2.7-3.3 lbs) and thinner.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Airpods Modal -->
+ <div id="airpodsModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2 class="gradient-text">AirPods Collection</h2>
+
+    <div class="modal-products">
+      <div class="product-card">
+        <img src="/images/airpodspro.png" alt="AirPods Pro">
+        <h3>AirPods Pro</h3>
+        <p>$249</p>
+        <ul>
+          <li>4x better Active Noise Cancellation than predecessors</li>
+          <li>Adaptive audio</li>
+          <li>Personalized Spatial Audio with dynamic head tracking.</li>
+        </ul>
+      </div>
+
+      <div class="product-card">
+        <img src="/images/airpodsmax.png" alt="AirPods Max">
+        <h3>AirPods Max</h3>
+        <p>$549</p>
+        <ul>
+          <li>High-fidelity audio</li>
+          <li>Top-tier Active Noise Cancellation (ANC)</li>
+          <li>Transparency mode, and Personalized Spatial Audio with dynamic head tracking.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================== SCRIPT ================== -->
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const modals = document.querySelectorAll(".modal");
+
+  // OPEN MODAL
+  document.querySelectorAll("[data-modal]").forEach(item => {
+    item.addEventListener("click", function(e) {
+      e.preventDefault();
+      const modal = document.getElementById(this.dataset.modal);
+      modal.classList.add("show");
+      document.body.style.overflow = "hidden"; // lock scroll
+    });
+  });
+
+  // CLOSE MODAL
+  document.querySelectorAll(".close").forEach(btn => {
+    btn.addEventListener("click", function() {
+      const modal = this.closest(".modal");
+      modal.classList.remove("show");
+      document.body.style.overflow = "auto";
+    });
+  });
+
+  // CLICK OUTSIDE TO CLOSE
+  modals.forEach(modal => {
+    modal.addEventListener("click", function(e) {
+      if(e.target === modal){
+        modal.classList.remove("show");
+        document.body.style.overflow = "auto";
+      }
+    });
+  });
+
+  // ESC KEY CLOSE
+  document.addEventListener("keydown", function(e){
+    if(e.key === "Escape"){
+      modals.forEach(modal => {
+        modal.classList.remove("show");
+        document.body.style.overflow = "auto";
+      });
+    }
+  });
+
+  // TOGGLE FEATURES
+  document.querySelectorAll(".details-btn").forEach(button => {
+    button.addEventListener("click", function() {
+      const card = this.closest(".iphone-card");
+      card.classList.toggle("active");
+    });
+  });
+});
+
+window.addEventListener("load", function() {
+
+  const intro = document.getElementById("intro");
+
+  setTimeout(() => {
+    intro.classList.add("hide");
+
+    // Optional smooth reveal animation
+    document.body.style.opacity = "0";
+    setTimeout(() => {
+      document.body.style.transition = "opacity 1s ease";
+      document.body.style.opacity = "1";
+    }, 200);
+
+  }, 3000); // 3 seconds intro
+});
+</script>
+
+<footer class="apple-footer">
+
+  <div class="footer-container">
+
+    <!-- Logo Section -->
+    <div class="footer-logo">
+      <img src="/images/footerlogo.png" alt="Apple Logo">
+      <p>Designed by Mubashir Saleem</p>
+    </div>
+
+    <!-- Links Section -->
+    <div class="footer-links">
+      <div class="footer-column">
+        <h4>Products</h4>
+        <a href="#">iPhone</a>
+        <a href="#">iPad</a>
+        <a href="#">MacBook</a>
+        <a href="#">Watch</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>Support</h4>
+        <a href="#">Help Center</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+      </div>
+
+      <div class="footer-column">
+  <h4>Connect</h4>
+
+  <a href="https://www.linkedin.com/in/maxkz07" target="_blank">
+    LinkedIn
+  </a>
+
+  <a href="https://github.com/mubashirkz" target="_blank">
+    GitHub
+  </a>
+
+  <a href="mubashirkhanzada.18@gmail.com">
+    Contact
+  </a>
+</div>
+
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Apple Clone Project. All rights reserved.</p>
+  </div>
+
+</footer>
+
+</body>
+</html>
